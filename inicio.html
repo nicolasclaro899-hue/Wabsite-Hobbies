@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nicolas — Meus Hobbies</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════════ -->
+  <header id="navbar">
+    <div class="nav-inner">
+
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Nicolas<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="navMenu">
+        <a href="index.html">Início</a>
+        <a href="programação.html">Programação</a>
+        <a href="musica.html">Música</a>
+        <a href="tenis.html">Esportes</a>
+        <a href="#sobre">Sobre Mim</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         SEÇÃO 1 — INÍCIO / HERO
+    ════════════════════════════════════════════ -->
+    <section id="inicio" class="hero">
+
+      <div class="hero-bg-grid"></div>
+      <div class="hero-glow"></div>
+
+      <div class="hero-content">
+        <p class="hero-tag">👋 Opa, tudo bem, seja bem-vindo!</p>
+        <h1 class="hero-title">
+          Eu sou <span class="accent">Nicolas</span><br />
+          estudante de <span class="green">TI</span>
+        </h1>
+        <p class="hero-sub">
+          Muito interessado por tecnologia, música e esportes. Neste site compartilho minha
+          jornada de aprendizado e tudo que me motiva a crescer todos os dias.
+        </p>
+        <div class="hero-actions">
+          <a href="#programacao" class="btn btn-primary">Conheça meus hobbies</a>
+          <a href="#contato" class="btn btn-outline">Fale comigo</a>
+        </div>
+
+        <!-- Cards rápidos de destaque -->
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span class="stat-icon">💻</span>
+            <span class="stat-label">Programação</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-icon">🎵</span>
+            <span class="stat-label">Música</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-icon">🏓</span>
+            <span class="stat-label">Esportes</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ilustração hero SVG inline -->
+      <div class="hero-illustration" aria-hidden="true">
+        <svg viewBox="0 0 420 380" xmlns="http://www.w3.org/2000/svg">
+          <!-- Monitor -->
+          <rect x="60" y="60" width="300" height="200" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+          <rect x="75" y="75" width="270" height="170" rx="8" fill="#0f172a"/>
+          <!-- Código no monitor -->
+          <rect x="90" y="92" width="100" height="8" rx="4" fill="#38bdf8" opacity=".7"/>
+          <rect x="90" y="110" width="70" height="7" rx="4" fill="#64748b" opacity=".6"/>
+          <rect x="105" y="125" width="120" height="7" rx="4" fill="#22c55e" opacity=".7"/>
+          <rect x="105" y="140" width="90" height="7" rx="4" fill="#64748b" opacity=".5"/>
+          <rect x="90" y="155" width="80" height="7" rx="4" fill="#38bdf8" opacity=".6"/>
+          <rect x="105" y="170" width="140" height="7" rx="4" fill="#64748b" opacity=".4"/>
+          <rect x="105" y="185" width="60" height="7" rx="4" fill="#22c55e" opacity=".6"/>
+          <rect x="90" y="200" width="100" height="7" rx="4" fill="#38bdf8" opacity=".5"/>
+          <rect x="90" y="215" width="50" height="7" rx="4" fill="#64748b" opacity=".4"/>
+          <!-- Cursor piscando -->
+          <rect x="145" y="215" width="8" height="7" rx="2" fill="#38bdf8" opacity=".9">
+            <animate attributeName="opacity" values="0.9;0;0.9" dur="1s" repeatCount="indefinite"/>
+          </rect>
+          <!-- Base monitor -->
+          <rect x="185" y="260" width="50" height="16" rx="4" fill="#1e293b"/>
+          <rect x="160" y="276" width="100" height="8" rx="4" fill="#1e293b"/>
+          <!-- Nota musical -->
+          <text x="300" y="160" font-size="42" fill="#22c55e" opacity=".5">♪</text>
+          <!-- Raquete tênis de mesa -->
+          <ellipse cx="340" cy="280" rx="26" ry="30" fill="#38bdf8" opacity=".18" transform="rotate(-20,340,280)"/>
+          <rect x="338" y="308" width="6" height="28" rx="3" fill="#64748b" opacity=".5" transform="rotate(-20,341,308)"/>
+          <!-- Bola -->
+          <circle cx="362" cy="260" r="7" fill="#fff" opacity=".12"/>
+        </svg>
+      </div>
+
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SEÇÃO 2 — PROGRAMAÇÃO
+    ════════════════════════════════════════════ -->
+    <section id="programacao">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-tag">💻 Tecnologia</span>
+          <h2 class="section-title">Minha Jornada na <span class="accent">Programação</span></h2>
+          <p class="section-sub">
+            A programação entrou na minha vida pela curiosidade de entender como sites,
+            aplicativos e sistemas funcionam. Desde então, estudo constantemente para me
+            tornar um desenvolvedor cada vez melhor.
+          </p>
+        </div>
+
+        <!-- Cards de tecnologias -->
+        <div class="cards-grid">
+
+          <article class="card" style="--delay:.05s">
+            <div class="card-icon-wrap badge-html">
+              <span>HTML</span>
+            </div>
+            <h3 class="card-title">HTML</h3>
+            <p class="card-text">
+              A linguagem de marcação que estrutura todo o conteúdo da web. Aprendo a
+              criar páginas semânticas e acessíveis, usando as tags corretas para cada
+              tipo de informação.
+            </p>
+            <div class="skill-bar">
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="--progress:75%"></div>
+              </div>
+              <span class="skill-pct">75%</span>
+            </div>
+          </article>
+
+          <article class="card" style="--delay:.15s">
+            <div class="card-icon-wrap badge-css">
+              <span>CSS</span>
+            </div>
+            <h3 class="card-title">CSS</h3>
+            <p class="card-text">
+              Responsável pela aparência e pelo layout das páginas. Estou aprendendo
+              Flexbox, Grid e animações para criar interfaces modernas e responsivas.
+            </p>
+            <div class="skill-bar">
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="--progress:65%"></div>
+              </div>
+              <span class="skill-pct">65%</span>
+            </div>
+          </article>
+
+          <article class="card" style="--delay:.25s">
+            <div class="card-icon-wrap badge-js">
+              <span>JS</span>
+            </div>
+            <h3 class="card-title">JavaScript</h3>
+            <p class="card-text">
+              A linguagem que dá vida às páginas com interatividade e lógica. Estudo
+              variáveis, funções, eventos e manipulação do DOM para criar experiências
+              dinâmicas.
+            </p>
+            <div class="skill-bar">
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="--progress:45%"></div>
+              </div>
+              <span class="skill-pct">45%</span>
+            </div>
+          </article>
+
+          <article class="card" style="--delay:.35s">
+            <div class="card-icon-wrap badge-back">
+              <span>Back</span>
+            </div>
+            <h3 class="card-title">Back-end</h3>
+            <p class="card-text">
+              Explorando os fundamentos do desenvolvimento de servidores, bancos de dados
+              e APIs. Entendendo como a parte invisível da web funciona para sustentar as
+              aplicações.
+            </p>
+            <div class="skill-bar">
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" style="--progress:25%"></div>
+              </div>
+              <span class="skill-pct">25%</span>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- O que gosto + objetivos -->
+        <div class="two-col">
+
+          <div class="info-block">
+            <h3>✨ O que gosto na programação</h3>
+            <p>
+              A programação permite transformar ideias em realidade. Com ela é possível
+              criar sites, sistemas, jogos e diversas soluções para problemas do dia a dia.
+              O que mais me fascina é a sensação de ver um projeto ganhar vida linha a linha.
+            </p>
+          </div>
+
+          <div class="info-block">
+            <h3>🎯 Meus objetivos</h3>
+            <ul class="goal-list">
+              <li>Aprender novas linguagens de programação</li>
+              <li>Criar projetos mais complexos e completos</li>
+              <li>Trabalhar como freelancer</li>
+              <li>Me tornar um desenvolvedor profissional</li>
+              <li>Contribuir para projetos open-source</li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SEÇÃO 3 — MÚSICA
+    ════════════════════════════════════════════ -->
+    <section id="musica" class="alt-bg">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-tag green-tag">🎵 Música</span>
+          <h2 class="section-title">Minha paixão pela <span class="green">Música</span></h2>
+          <p class="section-sub">
+            A música é uma das formas mais incríveis de expressão humana. Além de ouvir,
+            gosto de estudar teoria musical e entender como diferentes estilos são construídos.
+          </p>
+        </div>
+
+        <!-- Ilustração SVG de ondas sonoras -->
+        <div class="music-visual" aria-hidden="true">
+          <svg viewBox="0 0 600 100" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+            <polyline points="0,50 30,50 50,20 70,80 90,30 110,70 130,40 150,60 170,50 200,50 220,15 240,85 260,25 280,75 300,50 320,50 340,20 360,80 380,35 400,65 420,50 450,50 470,18 490,82 510,30 530,70 550,45 570,55 600,50"
+              fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".7">
+              <animateTransform attributeName="transform" type="translate" values="0,0;-30,0;0,0" dur="3s" repeatCount="indefinite"/>
+            </polyline>
+            <polyline points="0,50 30,50 50,30 70,70 90,20 110,80 130,45 150,55 170,50 200,50 220,25 240,75 260,35 280,65 300,50 320,50 340,30 360,70 380,25 400,75 420,50 450,50 470,28 490,72 510,40 530,60 550,50 570,50 600,50"
+              fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".4">
+              <animateTransform attributeName="transform" type="translate" values="0,0;30,0;0,0" dur="4s" repeatCount="indefinite"/>
+            </polyline>
+          </svg>
+        </div>
+
+        <div class="cards-grid">
+
+          <article class="card green-card" style="--delay:.05s">
+            <span class="card-icon">🎼</span>
+            <h3 class="card-title">Teoria Musical</h3>
+            <p class="card-text">
+              Estudar teoria musical é entender a gramática da música. Aprender sobre
+              escalas, acordes, intervalos e ritmo me ajuda a compreender por que certas
+              combinações de sons criam emoções tão distintas.
+            </p>
+          </article>
+
+          <article class="card green-card" style="--delay:.15s">
+            <span class="card-icon">🥁</span>
+            <h3 class="card-title">Ritmo & Compasso</h3>
+            <p class="card-text">
+              O ritmo é o coração da música. Entender compassos, subdivisões e grooves
+              me ajudou a perceber a estrutura por trás de qualquer gênero musical, do
+              samba ao rock.
+            </p>
+          </article>
+
+          <article class="card green-card" style="--delay:.25s">
+            <span class="card-icon">🎹</span>
+            <h3 class="card-title">Harmonia</h3>
+            <p class="card-text">
+              A harmonia é a arte de combinar notas simultaneamente. Estudar progressões
+              de acordes e tonalidades me revela como compositores criam tensão, emoção e
+              resolução nas músicas.
+            </p>
+          </article>
+
+          <article class="card green-card" style="--delay:.35s">
+            <span class="card-icon">📖</span>
+            <h3 class="card-title">História da Música</h3>
+            <p class="card-text">
+              Da música clássica ao hip-hop, cada gênero carrega um contexto histórico
+              rico. Explorar a evolução da música ao longo dos séculos amplia minha
+              visão cultural e artística.
+            </p>
+          </article>
+
+        </div>
+
+        <!-- Benefícios -->
+        <div class="benefits-row">
+          <div class="benefit-item">
+            <span class="benefit-icon">🧠</span>
+            <div>
+              <strong>Memória</strong>
+              <p>Aprender música fortalece a memória e a capacidade de concentração.</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <span class="benefit-icon">🎨</span>
+            <div>
+              <strong>Criatividade</strong>
+              <p>A prática musical estimula o pensamento criativo e a expressão artística.</p>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <span class="benefit-icon">🧩</span>
+            <div>
+              <strong>Raciocínio Lógico</strong>
+              <p>Estudos mostram que a música melhora o raciocínio matemático e lógico.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SEÇÃO 4 — ESPORTES
+    ════════════════════════════════════════════ -->
+    <section id="esportes">
+      <div class="container">
+
+        <div class="section-header">
+          <span class="section-tag">🏅 Esporte</span>
+          <h2 class="section-title">Meu esporte <span class="accent">favorito</span></h2>
+          <p class="section-sub">
+            Os esportes me ajudam a manter o equilíbrio entre mente e corpo. São um
+            exercício de disciplina, estratégia e superação constante.
+          </p>
+        </div>
+
+        <!-- Tênis de Mesa -->
+        <div class="sport-block">
+          <div class="sport-text">
+            <span class="section-tag">🏓 Tênis de Mesa</span>
+            <h3 class="sport-title">Tênis de Mesa</h3>
+            <p>
+              O tênis de mesa é um esporte que exige agilidade, reflexos rápidos e muita
+              concentração. É um jogo divertido e desafiador que me ajuda a manter a mente
+              ativa e o corpo em movimento. Cada partida é um treino mental tão intenso
+              quanto físico.
+            </p>
+            <p style="margin-top:1rem">
+              O esporte é praticado em mais de 220 países e tem mais de 300 milhões de
+              praticantes ao redor do mundo, sendo um dos esportes mais acessíveis e
+              populares do planeta.
+            </p>
+            <div class="sport-tags">
+              <span>Partidas dinâmicas</span>
+              <span>Técnicas variadas</span>
+              <span>Estratégias rápidas</span>
+              <span>Alto foco</span>
+              <span>Reflexos</span>
+              <span>Agilidade</span>
+            </div>
+          </div>
+
+          <!-- Ilustração SVG Tênis de Mesa -->
+          <div class="sport-illustration">
+            <svg viewBox="0 0 280 220" xmlns="http://www.w3.org/2000/svg">
+              <!-- Mesa -->
+              <rect x="20" y="130" width="240" height="12" rx="4" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.5"/>
+              <!-- Rede -->
+              <rect x="133" y="95" width="4" height="37" rx="2" fill="#64748b"/>
+              <line x1="20" y1="98" x2="260" y2="98" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3"/>
+              <!-- Pernas da mesa -->
+              <rect x="30" y="142" width="8" height="40" rx="3" fill="#1e3a5f"/>
+              <rect x="242" y="142" width="8" height="40" rx="3" fill="#1e3a5f"/>
+              <!-- Raquete esquerda -->
+              <ellipse cx="70" cy="100" rx="28" ry="32" fill="#38bdf8" opacity=".85" transform="rotate(-15,70,100)"/>
+              <ellipse cx="70" cy="100" rx="22" ry="26" fill="#0f172a" opacity=".6" transform="rotate(-15,70,100)"/>
+              <rect x="68" y="128" width="8" height="30" rx="4" fill="#64748b" transform="rotate(-15,72,128)"/>
+              <!-- Raquete direita -->
+              <ellipse cx="210" cy="100" rx="28" ry="32" fill="#22c55e" opacity=".85" transform="rotate(15,210,100)"/>
+              <ellipse cx="210" cy="100" rx="22" ry="26" fill="#0f172a" opacity=".6" transform="rotate(15,210,100)"/>
+              <rect x="204" y="128" width="8" height="30" rx="4" fill="#64748b" transform="rotate(15,208,128)"/>
+              <!-- Bola com trajetória -->
+              <circle cx="135" cy="75" r="9" fill="white" opacity=".9"/>
+              <circle cx="135" cy="75" r="5" fill="white" opacity=".3"/>
+              <!-- Trajetória pontilhada -->
+              <polyline points="75,108 95,78 135,72 175,78 205,108" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="5,4" opacity=".5"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Curiosidades -->
+        <div class="curiosities">
+          <h3 class="curiosities-title">🔍 Curiosidades sobre Tênis de Mesa</h3>
+          <div class="curiosities-grid">
+            <div class="curiosity-item"><b>A bola atinge até <strong>112 km/h</strong> em uma tacada profissional.</b></div>
+            <div class="curiosity-item"><b>É um esporte olímpico desde os <strong>Jogos de Seul em 1988</strong>.</b></div>
+            <div class="curiosity-item"><b>A China domina o esporte com mais de <strong>28 medalhas olímpicas</strong> de ouro.</b></div>
+            <div class="curiosity-item"><b>Uma partida pode durar de <strong>5 minutos a mais de 1 hora</strong>.</b></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SEÇÃO 5 — SOBRE MIM
+    ════════════════════════════════════════════ -->
+    <section id="sobre" class="alt-bg">
+      <div class="container">
+
+        <div class="section-header center">
+          <span class="section-tag">Sobre Mim</span>
+          <h2 class="section-title">Quem é <span class="accent">Nicolas</span>?</h2>
+        </div>
+
+        <div class="about-card">
+
+          <!-- Avatar SVG (placeholder de foto) -->
+          <div class="profile-avatar" aria-label="Foto de perfil">
+            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="60" cy="60" r="60" fill="#1e293b"/>
+              <circle cx="60" cy="48" r="22" fill="#38bdf8" opacity=".25"/>
+              <ellipse cx="60" cy="95" rx="36" ry="20" fill="#38bdf8" opacity=".2"/>
+              <circle cx="60" cy="48" r="18" fill="#38bdf8" opacity=".18"/>
+              <text x="60" y="56" text-anchor="middle" font-size="22" fill="#38bdf8" opacity=".8">N</text>
+            </svg>
+          </div>
+
+          <div class="about-content">
+            <p class="about-name">Nicolas</p>
+            <p class="about-role">Estudante de Tecnologia da Informação</p>
+
+            <p>
+              Sou um estudante muito interessado por tecnologia e aprendizado contínuo. Busco sempre
+              evoluir constantemente na programação enquanto exploro meus outros interesses,
+              como música e esportes. Acredito que cada novo conhecimento abre portas que
+              antes pareciam fechadas.
+            </p>
+            <p>
+              Acredito que aprender novas habilidades e desenvolver diferentes áreas do
+              conhecimento ajuda a crescer tanto profissionalmente quanto pessoalmente. A
+              combinação de tecnologia, arte e esporte me torna uma pessoa mais completa e
+              criativa.
+            </p>
+
+            <div class="about-tags">
+              <span>💻 Programador em formação</span>
+              <span>🎵 Apreciador de música</span>
+              <span>🏓 Atleta recreativo</span>
+              <span>📚 Aprendizado contínuo</span>
+              <span>🚀 Sonhador e realizador</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SEÇÃO 6 — CONTATO
+    ════════════════════════════════════════════ -->
+    <section id="contato">
+      <div class="container">
+
+        <div class="section-header center">
+          <span class="section-tag">📬 Contato</span>
+          <h2 class="section-title">Vamos nos <span class="accent">conectar</span>?</h2>
+          <p class="section-sub">
+            Se quiser trocar uma ideia, dar um feedback ou apenas dizer olá, estarei
+            por aqui. Escolha o canal que preferir!
+          </p>
+        </div>
+
+        <div class="contact-layout">
+
+          <!-- Links de contato -->
+          <div class="contact-links">
+
+            <a href="mailto:seuemail@exemplo.com" class="contact-link">
+              <span class="contact-icon">✉️</span>
+              <div>
+                <strong>E-mail</strong>
+                <span>seuemail@exemplo.com</span>
+              </div>
+            </a>
+
+            <a href="https://github.com/seu-github" target="_blank" rel="noopener" class="contact-link">
+              <span class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </span>
+              <div>
+                <strong>GitHub</strong>
+                <span>github.com/seu-github</span>
+              </div>
+            </a>
+
+            <a href="https://linkedin.com/in/seu-linkedin" target="_blank" rel="noopener" class="contact-link">
+              <span class="contact-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </span>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>linkedin.com/in/seu-linkedin</span>
+              </div>
+            </a>
+
+          </div>
+
+          <!-- Formulário -->
+          <form class="contact-form" onsubmit="handleSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="assunto">Assunto</label>
+              <input type="text" id="assunto" name="assunto" placeholder="Sobre o que quer falar?" />
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">
+              Enviar mensagem ✉️
+            </button>
+          </form>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       RODAPÉ
+  ════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+
+      <p class="footer-logo"><span class="logo-bracket">&lt;</span>Nicolas<span class="logo-bracket">/&gt;</span></p>
+      <p class="footer-sub">Estudante de TI apaixonado por tecnologia, música e esportes.</p>
+
+      <div class="footer-socials">
+        <a href="mailto:seuemail@exemplo.com" aria-label="E-mail">✉️</a>
+        <a href="https://github.com/seu-github" target="_blank" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/seu-linkedin" target="_blank" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+      </div>
+
+      <nav class="footer-nav">
+        <a href="#inicio">Início</a>
+        <a href="#programacao">Programação</a>
+        <a href="#musica">Música</a>
+        <a href="#esportes">Esportes</a>
+        <a href="#sobre">Sobre Mim</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <p class="footer-copy">© 2026 Nicolas — Desenvolvido com HTML &amp; CSS ❤️</p>
+
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════
+       JAVASCRIPT (navbar + animações + form)
+  ════════════════════════════════════════════ -->
+  <script>
+    /* Navbar scroll */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    /* Toggle mobile */
+    const toggle = document.getElementById('navToggle');
+    const menu   = document.getElementById('navMenu');
+    toggle.addEventListener('click', () => {
+      toggle.classList.toggle('open');
+      menu.classList.toggle('open');
+    });
+
+    /* Fecha menu ao clicar num link */
+    menu.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        toggle.classList.remove('open');
+        menu.classList.remove('open');
+      });
+    });
+
+    /* Link ativo na nav conforme scroll */
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('nav a');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          navLinks.forEach(a => a.classList.remove('active'));
+          const active = document.querySelector(`nav a[href="#${e.target.id}"]`);
+          if (active) active.classList.add('active');
+        }
+      });
+    }, { threshold: 0.4 });
+    sections.forEach(s => observer.observe(s));
+
+    /* Animação de entrada nas seções */
+    const fadeEls = document.querySelectorAll('.card, .benefit-item, .curiosity-item, .contact-link, .about-card, .sport-block');
+    const fadeObs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); fadeObs.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    fadeEls.forEach(el => { el.classList.add('fade-in'); fadeObs.observe(el); });
+
+    /* Barras de skill */
+    const bars = document.querySelectorAll('.skill-bar-fill');
+    const barObs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.width = e.target.style.getPropertyValue('--progress') ||
+            getComputedStyle(e.target).getPropertyValue('--progress');
+          barObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    bars.forEach(b => barObs.observe(b));
+
+    /* Formulário */
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('button[type=submit]');
+      btn.textContent = '✅ Mensagem enviada!';
+      btn.disabled = true;
+      btn.style.background = 'var(--green)';
+      setTimeout(() => {
+        btn.textContent = 'Enviar mensagem ✉️';
+        btn.disabled = false;
+        btn.style.background = '';
+        e.target.reset();
+      }, 3000);
+    }
+  </script>
+
+</body>
+</html>

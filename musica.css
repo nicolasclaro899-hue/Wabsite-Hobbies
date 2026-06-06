@@ -1,0 +1,161 @@
+
+.banner-musica{
+
+    height: 500px;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.55),
+            rgba(0,0,0,.55)
+        ),
+        url("img/musica.png");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.banner-conteudo{
+    color: white;
+    max-width: 800px;
+}
+
+.banner-conteudo h1{
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.banner-conteudo p{
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.bloco{
+    margin-bottom: 70px;
+}
+
+.bloco h2{
+    color: #0ea5e9;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.bloco p{
+    color: #475569;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card{
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    border-top: 5px solid #22c55e;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+}
+
+.card h3{
+    color: #0ea5e9;
+    margin-bottom: 10px;
+}
+
+ul{
+    padding-left: 20px;
+}
+
+li{
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+/* VOLTAR */
+
+.voltar-inicio{
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(
+        135deg,
+        rgba(14,165,233,.08),
+        rgba(34,197,94,.08)
+    );
+    border-radius: 20px;
+}
+
+.btn-voltar{
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(
+        135deg,
+        #0ea5e9,
+        #22c55e
+    );
+    color: white;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: .3s;
+}
+
+.btn-voltar:hover{
+    transform: translateY(-5px);
+}
+
+.btn-inicio{
+    display: inline-block;
+
+    margin: 30px;
+
+    text-decoration: none;
+
+    background: linear-gradient(
+        135deg,
+        #0ea5e9,
+        #22c55e
+    );
+
+    color: white;
+
+    padding: 12px 25px;
+
+    border-radius: 50px;
+
+    font-weight: bold;
+
+    box-shadow: 0 5px 15px rgba(14,165,233,.25);
+
+    transition: .3s;
+}
+
+.btn-inicio:hover{
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 20px rgba(14,165,233,.35);
+}
